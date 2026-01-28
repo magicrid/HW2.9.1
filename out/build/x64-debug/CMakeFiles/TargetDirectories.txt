@@ -1,0 +1,3 @@
+D:/Проект  VS/HW2.9.1/out/build/x64-debug/CMakeFiles/HW2.9.1.dir
+D:/Проект  VS/HW2.9.1/out/build/x64-debug/CMakeFiles/edit_cache.dir
+D:/Проект  VS/HW2.9.1/out/build/x64-debug/CMakeFiles/rebuild_cache.dir

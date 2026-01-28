@@ -1,0 +1,2 @@
+#pragma code_page(65001)
+1 /* CREATEPROCESS_MANIFEST_RESOURCE_ID */ 24 /* RT_MANIFEST */ "D:/Проект  VS/HW2.9.1/out/build/x64-debug/CMakeFiles/HW2.9.1.dir/embed.manifest"
